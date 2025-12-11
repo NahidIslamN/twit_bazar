@@ -1,0 +1,7 @@
+DATABASE_URL=postgresql+asyncpg://user:pass@localhost/dbname
+JWT_SECRET=secret_key
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your host email
+SMTP_PASS=your password
+EMAIL_FROM=yout from email
